@@ -1,0 +1,7 @@
+services:
+  films-aggregator-api:
+    build:
+      context: ./src
+      dockerfile: FilmsAggregator.API/Dockerfile
+    ports:
+      - "5001:8080"
