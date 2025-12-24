@@ -1,0 +1,6 @@
+@FilmsAggregator.API_HostAddress = http://localhost:5234
+
+GET {{FilmsAggregator.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
